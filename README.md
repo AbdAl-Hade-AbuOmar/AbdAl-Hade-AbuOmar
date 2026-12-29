@@ -6,29 +6,50 @@
 ## 👨‍💻 About Me
 
 - 🎓 Software Engineering student at Al-Zaytoonah University of Jordan.
-- 💻 Focused on Backend Development using ASP.NET Core.
-- 🌱 Currently learning Authentication, Authorization, and Software Architecture.
-- 🚀 Interested in building secure and scalable REST APIs.
-- 📚 Always learning and improving my software development skills.
+- 💻 Passionate about Backend Development using C# and ASP.NET Core.
+- 🚀 Interested in building secure, scalable, and maintainable REST APIs.
+- 🌱 Currently improving my skills in Authentication, Authorization, and Software Architecture.
+- 📚 Always learning and exploring new technologies.
 
-## 💻 Languages & Technologies
+## 💻 Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,js,html,css,php,postgres,mysql" />
+  <img src="https://skillicons.dev/icons?i=cs,java,js,php" />
+</p>
+
+## ⚙️ Frameworks & Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=dotnet,html,css" />
 </p>
 
 - ASP.NET Core Web API
 - Entity Framework Core
-- SQL Server & PostgreSQL
+- LINQ
 - REST APIs
 - Object-Oriented Programming (OOP)
 - Onion Architecture
 
-## 🛠️ Tools
+## 🗄️ Databases
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+</p>
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+
+- SQL
+- PL/SQL
+- Database Design
+
+## 🛠️ Development Tools
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,postman" />
 </p>
+
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
 ## 🎯 Current Focus
 
@@ -37,6 +58,11 @@
 - Software Architecture
 - Backend Development Best Practices
 - Building Real-World Projects
+- Improving Frontend Development Skills
+
+## 🏅 Certifications
+
+- GitHub Foundations
 
 ## 🌐 Connect with Me
 
